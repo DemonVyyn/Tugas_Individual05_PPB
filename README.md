@@ -9,7 +9,8 @@ Aplikasi Flutter **Manajemen Tugas & Produktivitas Mahasiswa** dengan **Global S
 **Flutter SDK >= 3.19 / Dart >= 3.3** (mendukung `sealed class` + pattern matching `switch`).
 
 ```bash
-cd taskflow
+git clone https://github.com/DemonVyyn/Tugas_Individual05_PPB.git
+cd Tugas_Individual05_PPB
 flutter pub get
 flutter run
 ```
